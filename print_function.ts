@@ -16,3 +16,6 @@ export function print(thing: any): any{
 //aadadddad
 
 //auto complete
+
+
+// new day
