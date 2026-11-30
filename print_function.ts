@@ -22,3 +22,4 @@ export function print(thing: any): any{
 //STATIC INTERVENTION
 
 //commit
+print("hello world")
