@@ -21,3 +21,4 @@ export function print(thing: any): any{
 // new day
 //STATIC INTERVENTION
 
+//commit
