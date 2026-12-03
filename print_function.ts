@@ -23,3 +23,5 @@ export function print(thing: any): any{
 
 //commit
 print("hello world")
+
+//new commit for this day
